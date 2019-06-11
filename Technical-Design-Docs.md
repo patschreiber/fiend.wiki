@@ -7,3 +7,6 @@
 
 **_The save functionality should probably use this, to prevent data from being saved if a user tabs out quickly._**
 
+### Web Workers
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers
+
