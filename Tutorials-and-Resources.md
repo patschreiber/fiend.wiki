@@ -12,3 +12,6 @@ Good intro doc to game loops
 
 ## Examples of top-down maps
 https://vgmaps.com/
+
+## Great way to relate the map's value at a set of coordinates to the tilemap's pixels. 
+* https://hashrocket.com/blog/posts/using-tiled-and-canvas-to-render-game-screens 
