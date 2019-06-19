@@ -15,3 +15,6 @@ https://vgmaps.com/
 
 ## Great way to relate the map's value at a set of coordinates to the tilemap's pixels. 
 * https://hashrocket.com/blog/posts/using-tiled-and-canvas-to-render-game-screens 
+
+## Writing a game engine
+https://bengsfort.github.io/articles/making-a-js-game-part-1-game-engine/
