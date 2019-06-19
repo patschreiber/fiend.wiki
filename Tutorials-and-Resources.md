@@ -17,4 +17,5 @@ https://vgmaps.com/
 * https://hashrocket.com/blog/posts/using-tiled-and-canvas-to-render-game-screens 
 
 ## Writing a game engine
-https://bengsfort.github.io/articles/making-a-js-game-part-1-game-engine/
+* https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
+* https://bengsfort.github.io/articles/making-a-js-game-part-1-game-engine/
