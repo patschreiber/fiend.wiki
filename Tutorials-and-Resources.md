@@ -1,5 +1,8 @@
 # Welcome to the fiend wiki!
 
+## Other Game's Source Code
+* https://archive.org/details/gamesourcecode
+
 Good intro doc to game loops
 * https://developer.mozilla.org/en-US/docs/Games/Anatomy
 * https://gameprogrammingpatterns.com/game-loop.html
