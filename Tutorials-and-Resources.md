@@ -25,7 +25,9 @@ https://vgmaps.com/
 
 ## Input
 * https://refactoring.guru/design-patterns/command/typescript/example
-* Event Listeners in TS https://stackoverflow.com/questions/12756423/is-there-an-alias-for-this-in-typescript
+* Event Listeners in TS 
+  * https://stackoverflow.com/questions/12756423/is-there-an-alias-for-this-in-typescript
+  * https://stackoverflow.com/questions/44606399/typescript-how-to-access-the-class-instance-from-event-handler-method
 
 ## Design Patterns in TypeScript
 * https://github.com/torokmark/design_patterns_in_typescript
