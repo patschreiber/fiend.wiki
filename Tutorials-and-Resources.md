@@ -23,5 +23,8 @@ https://vgmaps.com/
 * https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
 * https://bengsfort.github.io/articles/making-a-js-game-part-1-game-engine/
 
+## Input
+* https://refactoring.guru/design-patterns/command/typescript/example
+
 ## Design Patterns in TypeScript
 * https://github.com/torokmark/design_patterns_in_typescript
