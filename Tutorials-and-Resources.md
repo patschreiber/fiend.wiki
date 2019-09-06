@@ -30,8 +30,8 @@ https://vgmaps.com/
   * https://stackoverflow.com/questions/44606399/typescript-how-to-access-the-class-instance-from-event-handler-method
   * Nice OOP Example https://stackoverflow.com/questions/38023688/how-do-you-remove-an-event-listener-that-uses-this-in-typescript
 
+### Designing Input/Control Schemes
+* https://www.gamasutra.com/blogs/AndrewDotsenko/20170329/294676/Designing_Game_Controls.php
+
 ## Design Patterns in TypeScript
 * https://github.com/torokmark/design_patterns_in_typescript
-
-## Designing Input/Control Schemes
-* https://www.gamasutra.com/blogs/AndrewDotsenko/20170329/294676/Designing_Game_Controls.php
