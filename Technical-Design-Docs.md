@@ -13,13 +13,16 @@ _Phase 1_
 4. Sprite Animation Test
 
 _Phase 2_
-**0. Tooling?**
 1. Event Dispatcher 1.0
 2. Day/Night cycle 1.0
 3. Moon cycle and events 1.0
 4. NPC Social Graph 1.0
 5. NPC Behavior system 1.0
 
+_Phase 3_ 
+1. Tooling?
+
+_Phase 4_
 1. Battle System
 2. Quest System
 
