@@ -4,7 +4,7 @@
 Fiend will run on a custom engine, built in `TypeScript`. 
 
 ## Feature Roadmap
-_Phase 1_
+**_Phase 1:** "New Moon"_
 1. InputHandler 1.0
 2. GameObjects 1.0
 3. Player Object 1.0
@@ -12,20 +12,33 @@ _Phase 1_
 5. GameEntity Background Items Test
 4. Sprite Animation Test
 
-_Phase 2_
+**_Phase 2:** "Event Festival"_
 1. Event Dispatcher 1.0
 2. Day/Night cycle 1.0
-3. Moon cycle and events 1.0
+3. Moon cycle and lunar events 1.0
+
+**_Phase 3:** "Social Media"_
 4. NPC Social Graph 1.0
 5. NPC Behavior system 1.0
 
-_Phase 3_ 
+**_Phase 4:** "Patience Test"_
 1. Tooling?
+2. Add Unit Test Framework
+3. Add Test Coverage
 
-_Phase 4_
+**_Phase 5_**
+1. Save/load player data 
+2. Scene loader/unloader
+
+**_Phase 5:** "Valence"_
+1. Quest System
+
+** _Phase 6:** Gettysburg_
 1. Battle System
-2. Quest System
 
+**_Iceboxed Features_**
+1. Cloud save/load
+2. 
 
 ## Engine Components
 
