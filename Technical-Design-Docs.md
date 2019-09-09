@@ -41,9 +41,9 @@ GameActor extends GameObject
 
 ###### Prospective ActorStates superstates
 
-`Docile`: The Actor can be approached safely.
-`Agitated`: The Actor will have some of their behaviors "locked."
-`Aggressive`: The Actor will take `Aggressive` actions towards other actors in it's vicinity.
+* `Docile`: The Actor can be approached safely.
+* `Agitated`: The Actor will have some of their behaviors "locked."
+* `Aggressive`: The Actor will take `Aggressive` actions towards other actors in it's vicinity.
 
 ###### Substates available when Docile
 
