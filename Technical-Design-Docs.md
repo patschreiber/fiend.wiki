@@ -70,9 +70,9 @@ GameActor extends GameObject
 
 ###### Prospective advanced GameActorAttributes
 
-* `Feral`: Actor has [mute, unresponsive].
-* `Rabid`: Actor has [Feral], has states [Aggressive, Confused], and cannot change state from `Aggressive` or `Confused`.
-* `Moonkissed`: Actor is in the [Agitated, Confused] states, cannot change state unless the moon state changes from `full`, and has [Vocal, Unresponsive, Mobile] attributes.
+* `Feral`: Actor has [`mute`, `unresponsive`].
+* `Rabid`: Actor has `Feral` attributes, has states [`Aggressive`, `Confused`], and cannot change state from `Aggressive` or `Confused`.
+* `Moonkissed`: Actor is in the [`Agitated`, `Confused`] states, cannot change state unless the moon state changes from `full`, and has [`Vocal`, `Unresponsive`, `Mobile`] attributes.
 
 #### GameEntity
 Game Entities will be inert GameObjects that may or may not be interacted with by the player. Some examples of Game Entities that are unresponsive include `CobblestonePathTile`, `PineTree`, etc. Examples of Game Entities that can be interacted with include `TriggerableTile`, which will call a custom event when the tile is triggered, and `Fireplace`, that will toggle the Fireplace `on` or `off` when the player interacts with it.
