@@ -62,8 +62,8 @@ GameActor extends GameObject
 ##### Prospective GameActorAttributes
 
 * `Vocal`: Actor will respond when spoken to.
-* 'Mute': Actor cannot talk, but can be spoken to.
-* 'Receptive': Actor can be interacted with by the player.
+* `Mute`: Actor cannot talk, but can be spoken to.
+* `Receptive`: Actor can be interacted with by the player.
 * `Unresponsive`: Actor cannot be interacted with. Actor cannot speak or be spoken to. 
 * `Mobile`: Actor can move (modify their position member).
 * `Immobile`: Actor cannot move (cannot modify their position member). 
