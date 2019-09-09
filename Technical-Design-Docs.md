@@ -3,6 +3,27 @@
 ## Overview
 Fiend will run on a custom engine, built in `TypeScript`. 
 
+## Feature Roadmap
+_Phase 1_
+1. InputHandler 1.0
+2. GameObjects 1.0
+3. Player Object 1.0
+4. Initial NPC GameObject
+5. GameEntity Background Items Test
+4. Sprite Animation Test
+
+_Phase 2_
+**0. Tooling?**
+1. Event Dispatcher 1.0
+2. Day/Night cycle 1.0
+3. Moon cycle and events 1.0
+4. NPC Social Graph 1.0
+5. NPC Behavior system 1.0
+
+1. Battle System
+2. Quest System
+
+
 ## Engine Components
 
 ### GameObjects
