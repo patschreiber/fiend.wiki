@@ -18,8 +18,8 @@ _**Phase 2:** "Event Festival"_
 3. Moon cycle and lunar events 1.0
 
 _**Phase 3:** "Social Media"_
-4. NPC Social Graph 1.0
-5. NPC Behavior system 1.0
+1. NPC Social Graph 1.0
+2. NPC Behavior system 1.0
 
 _**Phase 4:** "Patience Test"_
 1. Tooling?
@@ -32,18 +32,18 @@ _**Phase 5:** "Saving"_
 _**Phase 6:** "Worldbuilding"_
 1. Initial low-res test world assets
 2. Initial low-res test GameActor assets
-2. Scene loader/unloader
-3. Sprite Animation Test
+3. Scene loader/unloader
+4. Sprite Animation Test
 
-_**Phase 6:**_ "Satchel"
+_**Phase 7:**_ "Satchel"
 1. Items
 2. PC Inventory System
 3. NPC Inventory System 
 
-_**Phase 7:** "Valence"_
+_**Phase 8:** "Valence"_
 1. Quest System
 
-_**Phase 8:** "Gettysburg"_
+_**Phase 9:** "Gettysburg"_
 1. Battle System
 
 _**Phase XX: Iceboxed Features**_
