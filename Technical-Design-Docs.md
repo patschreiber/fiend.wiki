@@ -8,8 +8,8 @@ _**Phase 1:** "New Moon"_
 1. InputHandler 1.0
 2. GameObjects 1.0
 3. Player Object 1.0
-4. Initial NPC GameObject
-5. GameEntity Background Items Test
+4. NPC GameObject 1.0
+5. GameEntity Background Items Test (GameEntity 1.0)
 4. Sprite Animation Test
 
 _**Phase 2:** "Event Festival"_
@@ -27,16 +27,23 @@ _**Phase 4:** "Patience Test"_
 3. Add Test Coverage
 
 _**Phase 5:** "Saving"_
-1. Save/load player data 
+1. Save/load player data
+
+_**Phase 6:** "Worldbuilding"_
+1. Initial low-res test world assets
+2. Initial low-res test GameActor assets
 2. Scene loader/unloader
+3. Sprite Animation Test
 
 _**Phase 6:**_ "Satchel"
-1. Inventory System
+1. Items
+2. PC Inventory System
+3. NPC Inventory System 
 
 _**Phase 7:** "Valence"_
 1. Quest System
 
-_**Phase 8:** Gettysburg_
+_**Phase 8:** "Gettysburg"_
 1. Battle System
 
 _**Phase XX: Iceboxed Features**_
