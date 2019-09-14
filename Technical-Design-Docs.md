@@ -26,14 +26,17 @@ _**Phase 4:** "Patience Test"_
 2. Add Unit Test Framework
 3. Add Test Coverage
 
-_**Phase 5_**
+_**Phase 5:** "Saving"_
 1. Save/load player data 
 2. Scene loader/unloader
 
-_**Phase 5:** "Valence"_
+_**Phase 6:**_ "Satchel"
+1. Inventory System
+
+_**Phase 7:** "Valence"_
 1. Quest System
 
-_**Phase 6:** Gettysburg_
+_**Phase 8:** Gettysburg_
 1. Battle System
 
 _**Phase XX: Iceboxed Features**_
