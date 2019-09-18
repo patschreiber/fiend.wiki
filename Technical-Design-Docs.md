@@ -1,10 +1,12 @@
 # Fiend Technical Design Document
 
 ## Overview
+
 Fiend will run on a custom engine, built in `TypeScript`. 
 
 ## Feature Roadmap
 _**Phase:** "New Moon"_
+
 _Initial proof-of-concept game engine items._
 1. InputHandler 1.0
 2. GameObjects 1.0
@@ -14,11 +16,13 @@ _Initial proof-of-concept game engine items._
 4. Sprite Animation Test
 
 _**Phase:** "Locomotive"_
+
 _The game engine features._
 Camera
 Offscreen Object Culling
 
 _**Phase:** "Event Festival"_
+
 _World events and systems that run in the game._
 1. Event Dispatcher 1.0
 2. Day/Night cycle 1.0
