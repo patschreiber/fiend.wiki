@@ -18,8 +18,8 @@ _Initial proof-of-concept game engine items._
 ### _**Phase:** "Locomotive"_
 
 _The game engine features._
-Camera
-Offscreen Object Culling
+* Camera
+* Offscreen Object Culling
 
 ### _**Phase:** "Event Festival"_
 
