@@ -18,6 +18,7 @@ _Initial proof-of-concept game engine items._
 ### _**Phase:** "Locomotive"_
 
 _The game engine features._
+* Message Bus
 * Camera
 * Offscreen Object Culling
 
