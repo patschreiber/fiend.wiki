@@ -15,49 +15,49 @@ _Initial proof-of-concept game engine items._
 5. GameEntity Background Items Test (GameEntity 1.0)
 4. Sprite Animation Test
 
-_**Phase:** "Locomotive"_
+### _**Phase:** "Locomotive"_
 
 _The game engine features._
 Camera
 Offscreen Object Culling
 
-_**Phase:** "Event Festival"_
+### _**Phase:** "Event Festival"_
 
 _World events and systems that run in the game._
 1. Event Dispatcher 1.0
 2. Day/Night cycle 1.0
 3. Moon cycle and lunar events 1.0
 
-_**Phase:** "Social Media"_
+### _**Phase:** "Social Media"_
 1. NPC Social Graph 1.0
 2. NPC Behavior system 1.0
 
-_**Phase:** "Patience Test"_
+### _**Phase:** "Patience Test"_
 1. Tooling?
 2. Add Unit Test Framework
 3. Add Test Coverage
 
-_**Phase:** "Saving"_
+### _**Phase:** "Saving"_
 1. Save/load player data
 
-_**Phase:** "Worldbuilding"_
+### _**Phase:** "Worldbuilding"_
 1. Initial low-res test world assets
 2. Initial low-res test GameActor assets
 3. Scene loader/unloader
 4. Sprite Animation Test
 
-_**Phase:**_ "Satchel"
+### _**Phase:**_ "Satchel"
 1. Items
 2. PC Inventory System
 3. NPC Inventory System 
 
-_**Phase:** "Valence"_
+### _**Phase:** "Valence"_
 1. Quest System
 
-_**Phase:** "Gettysburg"_
+### _**Phase:** "Gettysburg"_
 1. Battle System
 
-_**Phase XX: Iceboxed Features**_
+### _**Phase XX: Iceboxed Features**_
 1. Cloud save/load
 2. Level editor
 3. Mod support
