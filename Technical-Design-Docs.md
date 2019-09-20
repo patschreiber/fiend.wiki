@@ -13,19 +13,18 @@ _Initial proof-of-concept game engine items._
 3. Player Object 1.0
 4. NPC GameObject 1.0
 5. GameEntity Background Items Test (GameEntity 1.0)
-4. Sprite Animation Test
 
 ### _**Phase:** "Locomotive"_
 
 _The game engine features._
-* Message Bus
+* Event Dispatcher
 * Camera
 * Offscreen Object Culling
 
 ### _**Phase:** "Event Festival"_
 
 _World events and systems that run in the game._
-1. Event Dispatcher 1.0
+1. Event Dispatcher 2.0
 2. Day/Night cycle 1.0
 3. Moon cycle and lunar events 1.0
 
@@ -37,6 +36,7 @@ _World events and systems that run in the game._
 1. Tooling?
 2. Add Unit Test Framework
 3. Add Test Coverage
+4. TSLint
 
 ### _**Phase:** "Saving"_
 1. Save/load player data
@@ -57,6 +57,12 @@ _World events and systems that run in the game._
 
 ### _**Phase:** "Gettysburg"_
 1. Battle System
+
+### _**Phase:** "Fiend Animation Studios"_
+1. Real Sprites
+2. Real Tilemaps
+3. Character Designs/models
+
 
 ### _**Phase XX: Iceboxed Features**_
 1. Cloud save/load
