@@ -1,7 +1,7 @@
 Welcome to the fiend wiki! 
 
 
-## Game Design
+### Game Design
 * #### Look and Feel (Flavor)
 Let's paint a picture of feelings the game should evoke. 
 * ### World Building
