@@ -2,6 +2,8 @@ Welcome to the fiend wiki!
 
 
 ### Game Design
+* #### [Game Tenets](https://github.com/patschreiber/fiend/wiki/Tenets)
+The core objectives designing this game. If these are met, and the player still has fun, then the game was a success.  
 * #### Look and Feel (Flavor)
 Let's paint a picture of feelings the game should evoke. 
 * ### World Building
@@ -11,7 +13,7 @@ Where is this madness going to take place?
 
 ### Game Architecture 
 * #### Events
-* #### Save/Load
+* #### [Save/Load](https://github.com/patschreiber/fiend/wiki/Save-Load)
 
 ### Appendix
 * Feature Roadmap
