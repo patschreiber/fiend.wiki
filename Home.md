@@ -18,4 +18,5 @@ Where is this madness going to take place?
  
 ***
 
-## Scratchpads
+### Scratchpads
+* #### (Design)[https://github.com/patschreiber/fiend/wiki/Design-Scratchpad]
