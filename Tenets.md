@@ -20,6 +20,7 @@ How can the player deal with events that test their assumptions of the game rule
 
 # 6. The game should be able to recover, to an extent, if the Player's behavior goes against what the designer(s) intended.
 Can the player still have fun if they've killed every NPC in town. 
+
 Can the player still have fun if they spent 1,000 hours grinding in the first area? 
 
 
