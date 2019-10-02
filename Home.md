@@ -12,7 +12,7 @@ Where is this madness going to take place?
 
 
 ### Game Architecture 
-* #### Events
+* #### [Events](https://github.com/patschreiber/fiend/wiki/Events)
 * #### [Save/Load](https://github.com/patschreiber/fiend/wiki/Save-Load)
 
 ### Appendix
