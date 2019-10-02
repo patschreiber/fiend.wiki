@@ -6,13 +6,14 @@
 
 # 3. But they also can "win" with killing every NPC either directly or indirectly.
 
-# 4. Smartly-implemented random events add replay-ability by significantly altering the game between playthroughs. Smartly-implemented means we're not designing "single use" assets/functionality. 
+# 4. The game is significantly altered between playthroughs. 
+* Smartly-implemented random events add replay-ability by significantly altering the game between playthroughs. Smartly-implemented means we're not designing "single use" assets/functionality.
 
 * An example: Say the chosen backstory has the Player Character migrating from a war torn nation. If the PC spends more than a few consecutive days in the outskirts, the war will catch up to them and the town will be razed for the rest of the game. 
 
 # 5. Test the player's assumptions about the game world.
  
-How can the player deal with events that test their assumptions of the game rules? "I assumed I would have access to the town and NPCs...," "I thought I **had** to use magic." ...stuff like that.
+How can the player deal with events that test their assumptions of the game rules? "I assumed I would have access to the town and NPCs...," "I thought I **had** to use magic," "I thought I would always be playing as the fortune teller," ...stuff like that.
 
 **_By testing the player's assumptions in an intelligent way, we can add tension to the game while avoiding making these events feel "cheap."_**
 
