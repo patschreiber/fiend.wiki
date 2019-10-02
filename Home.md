@@ -22,3 +22,4 @@ Where is this madness going to take place?
 
 ### Scratchpads
 * #### [Design](https://github.com/patschreiber/fiend/wiki/Design-Scratchpad)
+* #### [Random](https://github.com/patschreiber/fiend/wiki/Scratchpad)
