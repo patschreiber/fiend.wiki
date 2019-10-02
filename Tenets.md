@@ -1,6 +1,10 @@
 # 1. Reward curiosity. 
 
-* The player tried to "worg" into a rabid beast in the outskirts and lead it back to town. Can the player terrorize the village as the ravenous beast? 
+The player tried to "worg" into a rabid beast in the outskirts and lead it back to town. Can the player terrorize the village as the ravenous beast? 
+
+# 2. Reward the player's natural play style. 
+
+Is the player a calm player? The shouldn't have to fight. Is the player a blood thirsty sociopath? They should be able to pit NPCs against each other. 
 
 # 2. Player can win without ever battling.
 
