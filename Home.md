@@ -16,7 +16,7 @@ Where is this madness going to take place?
 * #### [Save/Load](https://github.com/patschreiber/fiend/wiki/Save-Load)
 
 ### Appendix
-* Feature Roadmap
+* [Feature Roadmap](https://github.com/patschreiber/fiend/wiki/Feature-Roadmap)
  
 ***
 
