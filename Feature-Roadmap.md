@@ -1,18 +1,25 @@
 ### _**Phase:** "New Moon"_
 
 _Initial proof-of-concept game engine items._
-1. InputHandler 1.0
-2. GameObjects 1.0
-3. Player Object 1.0
+~~1. InputHandler 1.0~~
+~~2. GameObjects 1.0~~
+~~3. Player Object 1.0~~
 4. NPC GameObject 1.0
 5. GameEntity Background Items Test (GameEntity 1.0)
+
+### _**Phase:** "Component System (ECS)"_
+1. Initial Component System Proof of Concept
+2. Components for Key game features
 
 ### _**Phase:** "Locomotive"_
 
 _The game engine features._
-* Event Dispatcher
-* Camera
-* Offscreen Object Culling
+~~1. Event Dispatcher 1.0~~
+2. Scenes
+2. Camera
+3. Offscreen Object Culling
+4. GameObject rendering
+5. Entity Manager
 
 ### _**Phase:** "Event Festival"_
 
