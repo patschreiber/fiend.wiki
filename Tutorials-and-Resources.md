@@ -7,6 +7,9 @@ Good intro doc to game loops
 * https://developer.mozilla.org/en-US/docs/Games/Anatomy
 * https://gameprogrammingpatterns.com/game-loop.html
 
+## Component Systems
+* https://www.raywenderlich.com/2806-introduction-to-component-based-architecture-in-games
+
 ## Good list of JS types, about halfway down the page
 * https://devdocs.magento.com/guides/v2.3/coding-standards/docblock-standard-javascript.html
 
