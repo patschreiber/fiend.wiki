@@ -22,8 +22,9 @@ _World events and systems that run in the game._
 3. Moon cycle and lunar events 1.0
 
 ### _**Phase:** "Social Media"_
-1. NPC Social Graph 1.0
-2. NPC Behavior system 1.0
+1. Game AI (Brains)
+2. NPC Social Graph 1.0
+3. NPC Behavior system 1.0
 
 ### _**Phase:** "Patience Test"_
 1. Tooling?
