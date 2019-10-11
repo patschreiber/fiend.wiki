@@ -22,6 +22,7 @@ _The game engine features._
 5. GameObject rendering
 6. Entity Manager
 7. Debug Mode
+
   a. Turn on/off game assets (use primitive textures or not)
   b. Show FPS
   c. Stat modifications
