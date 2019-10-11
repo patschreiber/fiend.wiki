@@ -23,13 +23,15 @@ _The game engine features._
 6. Entity Manager
 7. Debug Mode
 
-  a. Turn on/off game assets (use primitive textures or not)
-  b. Show FPS
-  c. Stat modifications
-  d. Assets loaded in scene w/ instance IDs
-  e. Event log
-  f. Debug "levels" so you can selectively turn on debug features
-  g. MAYBE character path/action logging (e.g. replays. Could see what someone else did)
+#### Debug mode
+
+* Turn on/off game assets (use primitive textures or not)
+* Show FPS
+* Stat modifications
+* Assets loaded in scene w/ instance IDs
+* Event log
+* Debug "levels" so you can selectively turn on debug features
+* MAYBE character path/action logging (e.g. replays. Could see what someone else did)
 
 ### _**Phase:** "Event Festival"_
 
