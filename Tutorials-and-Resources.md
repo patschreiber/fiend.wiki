@@ -25,6 +25,7 @@ https://vgmaps.com/
 ## Writing a game engine
 * https://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
 * https://bengsfort.github.io/articles/making-a-js-game-part-1-game-engine/
+* TypeObjects http://www.cs.sjsu.edu/faculty/pearce/modules/patterns/analysis/top.htm
 
 ## Input
 * https://refactoring.guru/design-patterns/command/typescript/example
