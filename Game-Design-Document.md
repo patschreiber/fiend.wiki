@@ -22,6 +22,7 @@ This is an NPC description.
 
 #### Juniper Collins
 This is an NPC description. 
+
 |Stats||
 |-----|-----|
 |Age|31|
