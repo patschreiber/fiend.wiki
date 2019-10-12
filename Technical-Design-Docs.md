@@ -4,7 +4,7 @@
 
 Fiend will run on a custom engine, built in `TypeScript`. 
 
-## Engine Components
+## Engine Features
 
 ### GameObjects
 Game Objects (class: `GameObject`) are the physical entities that appear in game. Every other entity will inherit from GameObject. As such, it has a few universal members and methods. 
@@ -34,6 +34,34 @@ GameActor extends GameObject
   // Methods
   public update(): void
 ```
+
+***
+
+#### Components
+Components will be added onto game objects. 
+Game Objects WILL NOT house properties, as this will make the state of the `GameObject` execution-dependent.
+
+Example:
+```
+// Example GameObject
+class GameObject {
+  health: number;
+  position: Vector2
+
+  constructor() {
+    this.health = 100;
+    this.position = [123,10];
+  }
+}
+```
+Now let's say that the following code gets executed by the `main loop`.
+```
+MovementComponent.move();
+LifeforceComponent.applyDamage(100);
+```
+In this example, let's say the Player was the game object and they stood on a fire pit. They should take 100 damage and die. The movement component fires first which would move the player to a safe location. The LifeforceComponent would not apply damage since the Player was safe. 
+
+We want to avoid this kind of ordering problem so each component will manage it's own state. 
 
 ***
 
