@@ -37,8 +37,11 @@ https://vgmaps.com/
 ### Designing Input/Control Schemes
 * https://www.gamasutra.com/blogs/AndrewDotsenko/20170329/294676/Designing_Game_Controls.php
 
-## Design Patterns in TypeScript
+## Design Patterns
+### Design Patterns in TypeScript
 * https://github.com/torokmark/design_patterns_in_typescript
+###
+* Game Programming patterns https://www.habrador.com/tutorials/programming-patterns/
 
 ## TypeScript Cheat Sheet
 * https://www.sitepen.com/blog/typescript-cheat-sheet
