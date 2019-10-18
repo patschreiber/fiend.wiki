@@ -10,16 +10,13 @@ Welcome to the fiend wiki!
 ```
 ```
 
-### Game Design
-* #### [Game Tenets](https://github.com/patschreiber/fiend/wiki/Tenets)
-The core objectives designing this game. If these are met, and the player still has fun, then the game was a success.  
-* #### [Look and Feel (Flavor)](https://github.com/patschreiber/fiend/wiki/Look-and-Feel-(Flavor))
-Let's paint a picture of feelings the game should evoke. 
-* #### [World Building](https://github.com/patschreiber/fiend/wiki/World-Building)
-Where is this madness going to take place?
-* #### [Story](https://github.com/patschreiber/fiend/wiki/Story)
-What's the point?
+## Design and Development
 
+### Game Design
+* #### [Game Tenets](https://github.com/patschreiber/fiend/wiki/Tenets) The core objectives designing this game. If these are met, and the player still has fun, then the game was a success.  
+* #### [Look and Feel (Flavor)](https://github.com/patschreiber/fiend/wiki/Look-and-Feel-(Flavor)) Let's paint a picture of feelings the game should evoke. 
+* #### [World Building](https://github.com/patschreiber/fiend/wiki/World-Building) Where is this madness going to take place?
+* #### [Story](https://github.com/patschreiber/fiend/wiki/Story) What's the point?
 
 ### Game Architecture 
 * #### [Events](https://github.com/patschreiber/fiend/wiki/Events)
