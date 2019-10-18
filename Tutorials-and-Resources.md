@@ -1,5 +1,9 @@
 # Welcome to the fiend wiki!
 
+## UML Diagramming
+* https://www.tutorialspoint.com/uml/uml_overview.htm
+* UML editor for Mac http://staruml.io/
+
 ## Other Game's Source Code
 * https://archive.org/details/gamesourcecode
 
