@@ -5,6 +5,23 @@
 Fiend will run on a custom engine, built in `TypeScript`. 
 
 ## Engine Features
+|Feature|Purpose|
+|-------|-------|
+|Scenes|**TODO**|
+|Hierarchy Window|Every GameObject that appears in the scene|
+|GameObjects|**TODO**|
+|Events|**TODO**|
+|Triggers|Triggers listen for a message/event and executes code when it hears one|
+|Tooling|**TODO**|
+|JSON support|Can import supported GameObjects easily from an external file|
+|Asset Manager|Loads in external assets such as textures/sounds| 
+
+### Scenes
+#### Hierarchy Window
+
+### Tooling
+#### Debug
+
 
 ### GameObjects
 Game Objects (class: `GameObject`) are the physical entities that appear in game. Every other entity will inherit from GameObject. As such, it has a few universal members and methods. 
