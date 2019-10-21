@@ -15,6 +15,8 @@ Fiend will run on a custom engine, built in `TypeScript`.
 |Tooling|**TODO**|
 |JSON support|Can import supported GameObjects easily from an external file|
 |Asset Manager|Loads in external assets such as textures/sounds| 
+|Mod Support*|Allow others to extend the game easier than literally writing code for it|
+* Maybe
 
 ### Scenes
 #### Hierarchy Window
