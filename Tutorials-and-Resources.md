@@ -4,6 +4,9 @@
 * https://www.tutorialspoint.com/uml/uml_overview.htm
 * UML editor for Mac http://staruml.io/
 
+## Scene Graphs
+* https://gamedev.stackexchange.com/questions/106248/scene-management
+
 ## Other Game's Source Code
 * https://archive.org/details/gamesourcecode
 
