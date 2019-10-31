@@ -7,6 +7,7 @@
 ## Scene Graphs
 * https://gamedev.stackexchange.com/questions/106248/scene-management
 * http://www.kiwijs.org/documentation/tutorials/how-the-scene-graph-works/
+* https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-scenes/a/simple-scene-changes
 
 ## Other Game's Source Code
 * https://archive.org/details/gamesourcecode
