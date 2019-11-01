@@ -9,6 +9,9 @@
 ### Collision Detection
 * https://gamedev.stackexchange.com/questions/46423/boundaries-in-game-development-how-do-professionals-do-it
 
+## Rendering
+* How to get your renderer the information it needs https://gamedev.stackexchange.com/questions/33644/central-renderer-for-a-given-scene
+
 ## WebGL
 * https://webglfundamentals.org/
 
