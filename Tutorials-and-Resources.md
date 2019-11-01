@@ -1,7 +1,19 @@
 # Welcome to the fiend wiki!
 
+## AI
+* https://www.gamedev.net/articles/programming/artificial-intelligence/the-total-beginners-guide-to-game-ai-r4942/
+* [Behavior Trees](http://web.archive.org/web/20140107101446/http://www.altdevblogaday.com/2011/03/10/shocker-naive-object-oriented-behavior-tree-isnt-data-oriented/)
+* [F.E.A.R Game Dev Retrospective](http://alumni.media.mit.edu/~jorkin/goap.html)
+
+## Physics
+### Collision Detection
+* https://gamedev.stackexchange.com/questions/46423/boundaries-in-game-development-how-do-professionals-do-it
+
 ## WebGL
 * https://webglfundamentals.org/
+
+## Optimization
+* [Memory Management](https://blog.sessionstack.com/how-javascript-works-memory-management-how-to-handle-4-common-memory-leaks-3f28b94cfbec)
 
 ## UML Diagramming
 * https://www.tutorialspoint.com/uml/uml_overview.htm
