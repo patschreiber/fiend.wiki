@@ -17,6 +17,7 @@
 
 ## Optimization
 * [Memory Management](https://blog.sessionstack.com/how-javascript-works-memory-management-how-to-handle-4-common-memory-leaks-3f28b94cfbec)
+* More mem management https://medium.com/@savas/nomad-game-engine-part-2-ecs-9132829188e5
 
 ## UML Diagramming
 * https://www.tutorialspoint.com/uml/uml_overview.htm
