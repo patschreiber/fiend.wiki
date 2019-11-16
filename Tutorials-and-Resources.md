@@ -69,8 +69,9 @@ https://vgmaps.com/
 ## Design Patterns
 ### Design Patterns in TypeScript
 * https://github.com/torokmark/design_patterns_in_typescript
-###
+### Programming Patterns
 * Game Programming patterns https://www.habrador.com/tutorials/programming-patterns/
+* ECS tutorial in C++ http://thatgamesguy.co.uk/cpp-game-dev-15/
 
 ## TypeScript Cheat Sheet
 * https://www.sitepen.com/blog/typescript-cheat-sheet
