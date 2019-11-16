@@ -39,7 +39,10 @@ GameObject
     GameUnresponsiveEntity
     GameResponsiveEntity
 ```
+### Character Control
+Implement velocity, damping, etc. to make movement feel natural, but crisp. 
 
+***
 
 ### GameActor
 Game Actors will be able to interact with the environment without intervention from the player.
