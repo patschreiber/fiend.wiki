@@ -8,6 +8,7 @@
 ## Physics
 ### Collision Detection
 * https://gamedev.stackexchange.com/questions/46423/boundaries-in-game-development-how-do-professionals-do-it
+* Movement Cheatsheet http://www.somethinghitme.com/2013/11/13/snippets-i-always-forget-movement/
 
 ## Rendering
 * How to get your renderer the information it needs https://gamedev.stackexchange.com/questions/33644/central-renderer-for-a-given-scene
